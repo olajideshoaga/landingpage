@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+.brand {
+  margin-left: 40px;
+}
+
+.brand img {
+  width:;
+  height: 24px;
+  margin-top: 16px;
+}
+
+.brand h3 {
+  font-size:;
+  font-weight: lighter;
+}
+
+.box {
+  background-color: rgba(29, 192, 224, 0.329);
+  margin-top: 32px;
+}
+
+header {
+  display: flex;
+  padding: 16px;
+  width: 100%;
+  gap: 38px;
+}
+
+.brand {
+  display: flex;
+  gap: 10px;
+}
+nav {
+  display: flex;
+  gap: 430px;
+}
+
+ul {
+  display: flex;
+  margin-top: 16px;
+  gap: 48px;
+  list-style: none;
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-size: 12px;
+  font-weight: bolder;
+}
+
+nav button {
+  border: 2px solid;
+  border-color: #2b8ab1;
+  margin-top: 14px;
+  width: 130px;
+  height: 32px;
+  color: #2b8ab1;
+  font-weight: bold;
+  background-color:;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-section {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  width: 300px;
+}
+.hero-section p {
+  color: rgba(128, 128, 128, 0.764);
+}
+
+.first {
+  margin-top: 40px;
+  font-weight: bolder;
+  font-size: 10px;
+}
+
+.hero-section h1 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.middle {
+  margin-right: 100px;
+  font-size: 11px;
+  font-weight: bold;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.last {
+  font-weight: bolder;
+  font-size: 12px;
+}
+
+.input {
+  display: flex;
+  gap: 5px;
+}
+
+.text-area {
+  width: 220px;
+  height: 32px;
+  padding-top: 8px;
+  padding-left: 8px;
+  border: none;
+}
+
+.input button {
+  width: 180px;
+  height: 32px;
+  color: white;
+  background-color: orangered;
+  border: none;
+}
+
+.boxes {
+  display: flex;
+  padding:;
+  margin-left: 42px;
+  gap: 120px;
+}
+
+.boxes img {
+  height: 24px;
+  margin-top: 20px;
+}
+
+.box1 {
+  display: flex;
+  align-items:;
+  gap: 15px;
+  width: 280px;
+  margin-bottom: 30px;
+  margin-top: 60px;
+}
+
+.box1 h3 {
+  font-size: 14px;
+  font-weight: bolder;
+  margin-bottom: -8px;
+}
+
+.box1 p {
+  font-size: smaller;
+  color: rgba(128, 128, 128, 0.764);
+}
